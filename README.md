@@ -1,13 +1,13 @@
 ## Hey, I'm Saad 👋
 
-Software Engineer with 10+ years of experience designing and delivering scalable web applications using Python, Typescript and Java ecosystems.
+Software Engineer with 10+ years of experience designing and delivering scalable web applications using Python and Typescript ecosystems.
 Led development of startup & enterprise platforms, with a strong focus on domain drives design, security, scalability, performance and best UX/UI.
 
 ### 📊 GitHub Stats & Streak
 
 <div align="center">
   <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=saadaouad&show_icons=true"
+    src="https://github-stats-extended.vercel.app/api?username=saadaouad&show_icons=true"
     alt="GitHub Stats"
     width="49%"
   />
